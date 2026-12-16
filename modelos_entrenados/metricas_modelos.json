@@ -1,0 +1,29 @@
+{
+    "Regresion_Logistica": {
+        "Accuracy": 0.7381,
+        "Precision": 0.5043,
+        "Recall": 0.7834,
+        "F1_Score": 0.6136,
+        "ROC_AUC": 0.8413,
+        "CV_ROC_AUC_Mean": 0.8459,
+        "CV_ROC_AUC_Std": 0.0124
+    },
+    "Random_Forest": {
+        "Accuracy": 0.7651,
+        "Precision": 0.5451,
+        "Recall": 0.6952,
+        "F1_Score": 0.611,
+        "ROC_AUC": 0.838,
+        "CV_ROC_AUC_Mean": 0.8425,
+        "CV_ROC_AUC_Std": 0.0086
+    },
+    "Red_Neuronal_MLP": {
+        "Accuracy": 0.7828,
+        "Precision": 0.6181,
+        "Recall": 0.4759,
+        "F1_Score": 0.5378,
+        "ROC_AUC": 0.8385,
+        "CV_ROC_AUC_Mean": 0.841,
+        "CV_ROC_AUC_Std": 0.0138
+    }
+}
